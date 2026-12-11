@@ -1,0 +1,18 @@
+
+showcase("Neote is running!");
+
+$hd("Welcome to Neote!");
+$p("Your custom programming language is running inside the browser.");
+
+$div("This content was generated using Neote.")
+    .id("neote-message");
+
+$btn("Click Me")
+    .sense("click", function() {
+        notify("Hello from Neote!");
+    });
+
+st name = "Warren";
+
+showcase("Hello " + name);
+
