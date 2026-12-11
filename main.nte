@@ -1,25 +1,17 @@
 
-// Create the main application
-$hd("Welcome to Neote!");
+$hd("Welcome to Neote!") /id="heading"
 
-$p("A custom programming language that generates DOM content.");
+$p("A custom programming language that generates DOM content.")
 
 $div("Neote is successfully generating HTML!")
-    .id("message");
+    /id="message"
 
-// Create a button
-$btn("Click Me")
-    .id("myButton");
+$btn("Click Me") /id="myButton" /class="primary"
 
-// Create an input
-$input("Enter your name")
-    .id("username");
+$input("Enter your name") /id="username" /type="text"
 
-// Create a section
-$sctn("Your output will appear here.")
-    .id("output");
+$sctn("Your output will appear here.") /id="output"
 
-// Add JavaScript functionality
 doc.element("myButton").sense("click", function() {
     st name = doc.element("username").value;
 
