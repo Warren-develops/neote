@@ -1,18 +1,30 @@
 
-showcase("Neote is running!");
-
+// Create the main application
 $hd("Welcome to Neote!");
-$p("Your custom programming language is running inside the browser.");
 
-$div("This content was generated using Neote.")
-    .id("neote-message");
+$p("A custom programming language that generates DOM content.");
 
+$div("Neote is successfully generating HTML!")
+    .id("message");
+
+// Create a button
 $btn("Click Me")
-    .sense("click", function() {
-        notify("Hello from Neote!");
-    });
+    .id("myButton");
 
-st name = "Warren";
+// Create an input
+$input("Enter your name")
+    .id("username");
 
-showcase("Hello " + name);
+// Create a section
+$sctn("Your output will appear here.")
+    .id("output");
 
+// Add JavaScript functionality
+doc.element("myButton").sense("click", function() {
+    st name = doc.element("username").value;
+
+    doc.element("output").innerHTML =
+        "Hello, " + name + "! Generated using Neote.";
+
+    showcase("Button clicked!");
+});
